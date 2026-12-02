@@ -1,0 +1,1 @@
+print ("Day1: python, Vs code, and GIT are ready")
